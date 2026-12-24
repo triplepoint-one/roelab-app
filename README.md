@@ -17,7 +17,7 @@ I'm a Mac person, so it's made for the Mac first. So far it hasn't been anywhere
 
 Here's a demonstration of its salient features, in 1 minute 54 and without a sound. Press play:
 
-https://github.com/user-attachments/assets/THE-FILM
+https://github.com/user-attachments/assets/83494b53-bb21-44da-939b-6b5f1926801b
 
 <p align="center">
   <img src="docs/media/01-wires-itself.gif" alt="A sentence asks for a heater loop. Blocks and wires appear one group at a time until the loop closes, then a pressure curve draws itself and dips to 2.79 bar" width="880">
