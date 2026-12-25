@@ -7,13 +7,13 @@
 
 I know what a control loop should do long before I've finished dragging the blocks for it. So I describe it, and RoeLab places the blocks, wires them up and runs the model.
 
-There's no window to open. You talk to it through your favourite AI companion, and the work happens in MATLAB and Simulink.
+You talk to it through your favourite AI companion, and the work happens in MATLAB and Simulink. Once it's set up, there's no window to look after.
 
 I'm a Mac person, so it's made for the Mac first. So far it hasn't been anywhere else.
 
 | Can I have it? | Made for | Tested |
 |---|---|---|
-| Not yet. This page shows what it does. There's nothing to download, and the source stays with me | A Mac with Apple silicon, with MATLAB and Simulink on it | On one Mac with MATLAB R2026a. Nobody else's yet |
+| Not yet. This page shows what it does. There's nothing to download, and the source stays with me | A Mac with Apple silicon and MATLAB. With Simulink it builds models too | On one Mac with MATLAB R2026a. Nobody else's yet |
 
 Here's a demonstration of its salient features, in 1 minute 54 and without a sound. Press play:
 
@@ -44,6 +44,10 @@ https://github.com/user-attachments/assets/83494b53-bb21-44da-939b-6b5f1926801b
 **Long runs leave the conversation.** RoeGrid is the sibling that queues jobs. If you have it, a big sweep gets a MATLAB session to itself and you can carry on talking. Without it, a command that takes longer than three minutes gets a number, and your companion picks up the answer later.
 
 **No code reaches real hardware without a yes,** every single time.
+
+**MATLAB alone is enough.** Without Simulink the tools for models stay away, and scripts, tests, plots and long runs are the same. So far that was only tried on the bench.
+
+**It's becoming a finished Mac app,** with the setup in its window and no Python needed on the Mac. It looks for MATLAB, asks which AI companion should work with RoeLab, and has MATLAB roll a die at the end. It works here. Before it can work anywhere else, it needs our signature from Apple.
 
 The model in the pictures belongs to Kettle, a made-up rocket engine that runs on boiling water. 0.88 newtons of thrust. An apple weighs about one.
 
