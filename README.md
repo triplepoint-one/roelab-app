@@ -65,6 +65,12 @@ The model in the pictures belongs to Kettle, a made-up rocket engine that runs o
 | Simulink against the second simulation | 0.0000005 bar apart at most | 1,601 readings of one burn. That's the rounding in the file |
 | A search through 2,100 guides, block pages and rules | 0.01 s | Middle of 20. The first one after the app starts takes about a second. The very first reads them all and took 4.2 s |
 
+## Tested on
+
+| Device | System | What ran there |
+|---|---|---|
+| MacBook Pro with M5 Pro | macOS 27.3 | RoeLab with MATLAB R2026a and Simulink |
+
 ## What it can't do
 
 It isn't MATLAB. You need MathWorks' software and a licence for it.
