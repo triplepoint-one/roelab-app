@@ -43,6 +43,8 @@ https://github.com/user-attachments/assets/83494b53-bb21-44da-939b-6b5f1926801b
 
 **Long runs leave the conversation.** RoeGrid is the sibling that queues jobs. If you have it, a big sweep gets a MATLAB session to itself and you can carry on talking. Without it, a command that takes longer than three minutes gets a number, and your companion picks up the answer later.
 
+**It finds the data MATLAB keeps apart.** Where the Moon stands tonight is in a package of its own at MathWorks, and macOS may not let your companion look into it. Put a copy into RoeLab's folder, and it's found.
+
 **No code reaches real hardware without a yes,** every single time.
 
 **MATLAB alone is enough.** Without Simulink the tools for models stay away, and scripts, tests, plots and long runs are the same. So far that was only tried on the bench.
