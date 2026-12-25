@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/83494b53-bb21-44da-939b-6b5f1926801b
 
 **It looks things up before it builds.** MathWorks' 221 guides and its catalogue of blocks arrive with the toolkits. RoeLab searches them on your Mac, together with its working rules and any notes you leave it.
 
-**Long runs leave the conversation.** RoeGrid is the sibling that queues jobs. If you have it, a big sweep gets a MATLAB session to itself and you can carry on talking.
+**Long runs leave the conversation.** RoeGrid is the sibling that queues jobs. If you have it, a big sweep gets a MATLAB session to itself and you can carry on talking. Without it, a command that takes longer than three minutes gets a number, and your companion picks up the answer later.
 
 **No code reaches real hardware without a yes,** every single time.
 
@@ -57,7 +57,7 @@ The model in the pictures belongs to Kettle, a made-up rocket engine that runs o
 | One burn, simulated twice to check the solver | 1.5 s | Middle of three. The first took 8.3 s |
 | 200 nudged burns | 20 s | Middle of three. The first took 29 s |
 | Simulink against the second simulation | 0.0000005 bar apart at most | 1,601 readings of one burn. That's the rounding in the file |
-| A search through 2,100 guides, block pages and rules | 0.01 s | Middle of 20. The first one takes 4.2 s, because it reads them all |
+| A search through 2,100 guides, block pages and rules | 0.01 s | Middle of 20. The first one after the app starts takes about a second. The very first reads them all and took 4.2 s |
 
 ## What it can't do
 
@@ -77,7 +77,7 @@ RoeLab opens no connection to the internet. There's no account, no analytics and
 
 ## How it's made
 
-Fewer than 900 lines of plain Python with nothing to install. One part starts MathWorks' MATLAB MCP Server and passes its tools through untouched, the other searches the guides on your Mac.
+About 1,300 lines of plain Python with nothing to install. One part starts MathWorks' MATLAB MCP Server and passes its tools through untouched, the other searches the guides on your Mac.
 
 Made by Rohan Vimal at [Triple Point](https://triplepoint.one). The code was developed with Claude. The heater turned out 94 watts short, and we left it that way.
 
